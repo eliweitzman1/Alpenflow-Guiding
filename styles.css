@@ -63,9 +63,10 @@ th,td{text-align:left;padding:.85rem .5rem;border-bottom:1px solid var(--ice)}
 td:last-child,th:last-child{text-align:right}
 .note{color:var(--muted);font-size:1rem;margin-top:1rem}
 
-#ski{background:linear-gradient(rgba(16,27,35,.62),rgba(16,27,35,.62)),url("images/ski.jpg") center/cover no-repeat;color:#fff}
-#ski .services p{color:#E6EEF2}
-#ski .services h3{border-top-color:#fff}
+#ski{background:#E9E8EA url("images/ski.jpg") center bottom/cover no-repeat;color:#101B23}
+#ski h1,#ski .services h3{color:#1D4E7A}
+#ski .services p{color:#101B23}
+#ski .services h3{border-top-color:#1D4E7A}
 #education{background:linear-gradient(rgba(16,27,35,.62),rgba(16,27,35,.62)),url("images/education.jpg") center/cover no-repeat;color:#fff}
 #education .services p{color:#E6EEF2}
 #education .services h3{border-top-color:#fff}
@@ -131,3 +132,41 @@ header.site.scrolled{background:rgba(255,255,255,.95);box-shadow:0 1px 8px rgba(
 
 .guide-photo{display:block;width:100%;height:auto;border-radius:6px;margin-bottom:1.25rem}
 #guides .services{grid-template-columns:repeat(auto-fit,minmax(min(20rem,100%),1fr));align-items:start}
+
+@media(max-width:40rem){#ski .services>div{background:rgba(255,255,255,.78);border-radius:6px;padding:0 1rem 1rem;border-top:3px solid #1D4E7A}#ski .services h3{border-top:0}}
+
+/* Centered, see-through menu */
+:root{--menu-logo:min(15rem,28vh,45vw)}
+.menu-open nav#menu{align-items:center;text-align:center}
+nav#menu{background:rgba(16,27,35,.8)}
+.menu-open .logo .logo-menu{position:fixed;top:1.25rem;left:50%;transform:translateX(-50%)}
+.menu-open .hero-logo{visibility:hidden}
+
+/* Ski and Education: one column, line under each title */
+#ski .services,#education .services{grid-template-columns:1fr;max-width:44rem}
+#ski .services h3,#education .services h3{font-size:clamp(1.8rem,4.5vw,2.5rem);border-top:0;border-bottom:3px solid;padding:0 0 .6rem;margin-bottom:.9rem}
+#ski .services h3{border-bottom-color:#1D4E7A}
+#education .services h3{border-bottom-color:#fff}
+#ski .services>div{border-top:0}
+@media(max-width:40rem){#ski .services>div{padding-top:1rem}}
+#ski .services>div{background:rgba(255,255,255,.78);border-radius:6px;padding:1rem 1.25rem 1.25rem}
+
+/* Contact form */
+.contact-form{display:grid;gap:1rem;max-width:34rem;margin-bottom:1.5rem}
+.contact-form label{display:grid;gap:.35rem;font-weight:600}
+.contact-form input,.contact-form select,.contact-form textarea{font:inherit;width:100%;padding:.7rem .85rem;border:1px solid #6C9BAE;border-radius:6px;background:#fff;color:#101B23}
+.contact-form textarea{resize:vertical}
+.contact-form .btn{justify-self:start;border:0;cursor:pointer;font:600 1.05rem var(--body)}
+
+/* Footer directory */
+footer{text-align:center}
+.directory{display:flex;flex-wrap:wrap;justify-content:center;gap:.5rem 2rem;margin-bottom:1.25rem}
+.directory a{color:#E6EEF2;text-decoration:none;font-weight:600;padding:.35rem 0}
+.directory a:hover{text-decoration:underline}
+#contact-page+*,.page footer{border-top:1px solid rgba(255,255,255,.15)}
+
+#custom-skis .btn{background:var(--night);color:#fff;margin-top:1rem}
+#custom-skis .btn:hover{background:#2c4a5e}
+@media (prefers-color-scheme:dark){#custom-skis .btn{background:#fff;color:#101B23}#custom-skis .btn:hover{background:#DCE8ED}}
+#custom-skis .disclosure{font-size:.85rem;color:var(--muted);margin-top:.5rem}
+#custom-skis .romp-photo{display:block;width:100%;height:auto;border-radius:6px;margin-bottom:2rem}

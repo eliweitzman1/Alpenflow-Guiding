@@ -32,13 +32,41 @@
   <section id="contact-page">
     <div class="wrap">
       <h1>Contact Us</h1>
-      <p><a class="btn" href="mailto:info@alpenflowguiding.com">Email info@alpenflowguiding.com</a></p>
+      <form class="contact-form" action="https://formsubmit.co/info@alpenflowguiding.com" method="POST">
+        <input type="hidden" name="_subject" value="New website inquiry">
+        <input type="hidden" name="_template" value="table">
+        <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
+        <label>Name<input type="text" name="name" autocomplete="name" required></label>
+        <label>Email<input type="email" name="email" autocomplete="email" required></label>
+        <label>Phone (optional)<input type="tel" name="phone" autocomplete="tel"></label>
+        <label>I’m interested in
+          <select name="interest">
+            <option value="" selected></option>
+            <option>Backcountry Skiing</option>
+            <option>Snowcat Skiing</option>
+            <option>Avalanche Courses</option>
+            <option>Wilderness Medicine</option>
+            <option>Something else</option>
+          </select>
+        </label>
+        <label>Message<textarea name="message" rows="5" required></textarea></label>
+        <button class="btn" type="submit">Send message</button>
+      </form>
+      <p>Or email us at <a href="mailto:info@alpenflowguiding.com">info@alpenflowguiding.com</a></p>
     </div>
   </section>
 </main>
 
 <footer>
   <div class="wrap">
+    <nav class="directory" aria-label="Site directory">
+      <a href="index.html">Home</a>
+      <a href="ski.html">Ski</a>
+      <a href="education.html">Education</a>
+      <a href="guides.html">Our Guides</a>
+      <a href="contact.html">Contact Us</a>
+      <a href="custom-skis.html">Make Custom Skis</a>
+    </nav>
     <small>&copy; 2026 Alpenflow Guiding</small>
   </div>
 </footer>
