@@ -9,3 +9,9 @@
   m.addEventListener('click',function(e){if(e.target.tagName==='A')set(false)});
   document.addEventListener('keydown',function(e){if(e.key==='Escape'&&h.classList.contains('menu-open')){set(false);b.focus()}});
 })();
+(function(){
+  var header=document.querySelector('header.site');
+  function update(){header.classList.toggle('scrolled',window.scrollY>10)}
+  window.addEventListener('scroll',update,{passive:true});
+  update();
+})();

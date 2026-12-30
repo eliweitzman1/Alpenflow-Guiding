@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="30 25 240 175" width="480" height="350" role="img" aria-label="Alpenflow Guiding mountain logo">
+  <defs>
+    <mask id="cut" maskUnits="userSpaceOnUse" x="0" y="0" width="300" height="240">
+      <rect x="0" y="0" width="300" height="240" fill="white"/>
+      <g transform="translate(150.1,84) rotate(42.5)" fill="none" stroke="black" stroke-width="1.7" stroke-linecap="round">
+        <path d="M0 0 C13 7 -13 22 0 29 C13 36 -13 51 0 58 C13 65 -13 80 0 87 C13 94 -13 109 0 116 C13 123 -13 138 0 145"/>
+        <path d="M5 0 C18 7 -8 22 5 29 C18 36 -8 51 5 58 C18 65 -8 80 5 87 C18 94 -8 109 5 116 C18 123 -8 138 5 145"/>
+      </g>
+    </mask>
+  </defs>
+  <path mask="url(#cut)" fill-rule="evenodd" fill="#FFFFFF" d="M40 188 L180 35 L260 137 L195 77 L225 157 L186 132 L190 188 L119 188 L123 166 L104 188 Z M149 112 L150 134 L130 134 Z M179.5 49 L195.3 69 L188 65 L182 76 L175 67 L169 78 L162 71 L154 77 Z"/>
+</svg>

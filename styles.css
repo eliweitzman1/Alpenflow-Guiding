@@ -100,3 +100,34 @@ footer small{display:block;color:#9DB1BD}
   .light-top .logo .logo-closed{display:none}
   .light-top .logo .logo-open{display:block}
 }
+
+.hero h1.hero-logo{max-width:none}
+.hero-logo img{display:block;width:min(34rem,85%,70vh);height:auto;margin:0 auto}
+.hero .wrap{text-align:center}
+.hero p.lead{margin-left:auto;margin-right:auto}
+
+/* Header stays put while scrolling */
+header.site{position:fixed;transition:background-color .2s,box-shadow .2s}
+header.site.scrolled{background:rgba(255,255,255,.95);box-shadow:0 1px 8px rgba(16,27,35,.15)}
+.dark-top header.site.scrolled{background:rgba(16,27,35,.95)}
+.light-top header.site.scrolled{background:var(--snow)}
+.menu-open header.site.scrolled{background:transparent;box-shadow:none}
+
+/* Large logo in the open menu */
+:root{--menu-logo:min(15rem,28vh)}
+.logo .logo-menu{display:none}
+.menu-open .logo{display:block;width:var(--menu-logo);height:2.75rem}
+.menu-open .logo .logo-open,.menu-open .logo .logo-closed{display:none}
+.menu-open .logo .logo-menu{display:block;position:absolute;width:auto;height:var(--menu-logo);max-width:75vw;object-fit:contain;object-position:left top}
+.menu-open nav#menu{justify-content:flex-start;overflow-y:auto;padding-top:calc(var(--menu-logo) + 3rem)}
+
+.intro{text-align:center}
+.intro p{margin:0 auto;font-size:1.2rem}
+
+.intro .btn{background:var(--night);color:#fff}
+.intro .btn:hover{background:#2c4a5e}
+@media (prefers-color-scheme:dark){.intro .btn{background:#fff;color:#101B23}.intro .btn:hover{background:#DCE8ED}}
+.intro p:last-child{margin-top:2rem}
+
+.guide-photo{display:block;width:100%;height:auto;border-radius:6px;margin-bottom:1.25rem}
+#guides .services{grid-template-columns:repeat(auto-fit,minmax(min(20rem,100%),1fr));align-items:start}
