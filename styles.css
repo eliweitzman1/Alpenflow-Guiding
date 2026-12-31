@@ -185,3 +185,5 @@ footer{text-align:center}
 .lightbox button{position:absolute;top:50%;transform:translateY(-50%);width:3.25rem;height:4rem;background:none;border:0;color:#fff;font:400 3rem/1 var(--body);cursor:pointer}
 .lightbox .lb-prev{left:.25rem}
 .lightbox .lb-next{right:.25rem}
+.form-status{font-weight:600;margin:0 0 1.5rem}
+.form-status:empty{margin:0}
